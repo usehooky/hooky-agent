@@ -1,0 +1,15 @@
+{
+  "name": "hooky",
+  "description": "Hooky: TikTok marketing for your app, run by your agent.",
+  "owner": {
+    "name": "Hooky",
+    "url": "https://usehooky.com"
+  },
+  "plugins": [
+    {
+      "name": "hooky",
+      "source": "./plugin",
+      "description": "TikTok marketing for your app: trends in your niche, AI UGC posts, drafts in your TikTok inbox, results the next day."
+    }
+  ]
+}

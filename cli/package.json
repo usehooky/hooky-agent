@@ -1,0 +1,38 @@
+{
+  "name": "usehooky",
+  "version": "0.1.0",
+  "description": "Hooky from the terminal: find what is working on TikTok in your app's niche, make the posts, send them as drafts, read the results. For people and for AI agents.",
+  "keywords": [
+    "hooky",
+    "tiktok",
+    "ugc",
+    "marketing",
+    "mcp",
+    "agent",
+    "cli"
+  ],
+  "homepage": "https://usehooky.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/usehooky/hooky-agent.git",
+    "directory": "cli"
+  },
+  "bugs": {
+    "url": "https://github.com/usehooky/hooky-agent/issues"
+  },
+  "author": "Hooky (https://usehooky.com)",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "hooky": "bin/hooky.mjs"
+  },
+  "files": [
+    "bin",
+    "src/*.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}
