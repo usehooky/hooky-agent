@@ -18,7 +18,7 @@ claude plugin marketplace add usehooky/hooky-agent
 claude plugin install hooky@hooky
 ```
 
-Then `/mcp` to sign in to Hooky, or let the skill use the command.
+Then `/mcp` to sign in to Hooky, or let the skill use the command. The skill reads freely and asks you before it makes a post, sends one or turns the daily run on.
 
 ## Any other agent
 
@@ -32,4 +32,8 @@ npm i -g usehooky
 hooky auth:login
 ```
 
-A Hooky account with a plan and a connected TikTok account is needed: https://usehooky.com
+```bash
+hooky status
+```
+
+`hooky status` says whether you are signed in and what is ready. A Hooky account with a plan and a connected TikTok account is needed: https://usehooky.com

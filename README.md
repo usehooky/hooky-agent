@@ -24,19 +24,28 @@ hooky auth:login
 hooky status
 ```
 
-Then the loop:
+`hooky status` says whether you are signed in, what plan you are on and whether TikTok is connected. These only read, so run them freely:
 
 ```bash
 hooky trends
 ```
 
 ```bash
-hooky run
+hooky posts
 ```
 
 ```bash
 hooky results
 ```
+
+These make or send, so run them when you mean to:
+
+| Command | What it does |
+| --- | --- |
+| `hooky generate "<hook>"` | Makes a post, one from the month's allowance |
+| `hooky post <id>` | Sends a finished post to your TikTok inbox as a draft |
+| `hooky run` | Runs the whole loop now: makes the day's posts and sends what is ready |
+| `hooky schedule --daily` | Turns the daily run on: Hooky then makes and sends posts every day by itself |
 
 `hooky --help` lists every command. Each one takes `--json`, exits with 1 on failure, and prints a `Try:` line that says what to do next.
 
@@ -50,7 +59,7 @@ claude plugin marketplace add usehooky/hooky-agent
 claude plugin install hooky@hooky
 ```
 
-The plugin adds the skill and the MCP server. Run `/mcp` to sign in.
+The plugin adds the skill and the MCP server. Run `/mcp` to sign in, or let the skill use the `hooky` command. The skill reads freely and asks you before it makes a post, sends one or turns the daily run on.
 
 ## Other agents
 
