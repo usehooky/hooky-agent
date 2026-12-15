@@ -2,7 +2,7 @@
 name: hooky
 description: Run TikTok marketing for the user's app with Hooky. Finds short videos that are working in the app's niche right now, makes AI UGC posts from those patterns, sends them to the user's TikTok inbox as drafts, and reads the results the next day. Use when the user wants TikTok posts, hooks or UGC videos for their app, asks what is trending in their niche, asks how their posts did, or wants daily posting to run by itself.
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
   openclaw:
     homepage: https://usehooky.com
     requires:
